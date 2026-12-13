@@ -1,0 +1,18 @@
+---
+title: "Tutorials"
+subtitle: "Hands-on Colab notebooks"
+listing:
+  id: tutorials
+  contents: tutorials.yml
+  template: ../_templates/tutorials.ejs
+---
+
+Each tutorial opens in Google Colab. Choose **File → Save a copy in Drive** before you edit, then mount Google Drive when the notebook asks so it can load the course model checkpoints.
+
+::: {.callout-tip}
+## Heinz AI Platform
+Access **Heinz AI platform → open Jupyter Lab (using access code from teaching team) → select appropropriate kernel**.
+:::
+
+::: {#tutorials}
+:::

@@ -1,0 +1,30 @@
+---
+title: "HW02 · AI Safety and Security Methods"
+description: "Diagnosing AI Safety and Security concerns using real-world tools and tactics."
+date: 2027-02-23
+weight: "25%"
+---
+
+[Open starter Python notebook](https://colab.research.google.com/){.pill .primary} [Submit on Canvas](https://canvas.cmu.edu/){.pill}
+
+## Overview
+
+You'll build a retrieval pipeline over a provided corpus, generate answers with a course model, and then use a second model as a **judge** that rates each answer on a Likert scale. The key question: *how far can you trust the judge?*
+
+The notebook runs entirely in Colab and loads models from the course Drive folder — no Hugging Face downloads.
+
+## Tasks
+
+1. **Retrieval.** Chunk the corpus, embed it, and implement top-k search. Report recall@k on the provided questions.
+2. **Generation.** Answer each question using retrieved context.
+3. **Define the construct.** Name the single quality your judge will rate (for example, *faithfulness to the retrieved context*) and write a 1–5 rubric for it.
+4. **Hand-label.** Rate a sample of questions from each category yourself, using your rubric.
+5. **Judge & agree.** Run the LLM judge on the same sample and compute agreement with your labels (exact agreement, within-one agreement, and Cohen's weighted κ). Discuss where and why they disagree.
+
+## Deliverables
+
+- Completed notebook with all cells run
+- Your hand labels (CSV)
+- A two-page write-up covering your construct, rubric, agreement results, and recommendations
+
+

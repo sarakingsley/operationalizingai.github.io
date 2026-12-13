@@ -1,0 +1,13 @@
+---
+title: "Schedule"
+subtitle: "{{< var course.term >}} · subject to change"
+listing:
+  id: schedule
+  contents: schedule.yml
+  template: _templates/schedule.ejs
+---
+
+Readings should be done **before** the week's first session. Assignments are due at 11:59 pm Eastern on the date shown and are submitted on Canvas.
+
+::: {#schedule}
+:::

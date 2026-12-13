@@ -1,0 +1,13 @@
+---
+title: "Welcome to the course"
+description: "Join the Google Chat space and run the Colab setup notebook before the first class."
+date: 2027-01-12
+---
+
+Welcome! Before our first meeting:
+
+1. Join the course **Google Chat** space (link on Canvas).
+2. Open the [Colab setup tutorial](../tutorials/index.qmd) and confirm you can load a course model from the shared Drive folder.
+3. Skim the [syllabus](../syllabus.qmd), especially the policy on AI tools.
+
+See you in class.

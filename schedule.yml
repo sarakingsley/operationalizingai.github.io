@@ -1,0 +1,151 @@
+# One row per week. Fields: week, day, topic, notes, materials [{text, href}],
+# due (string or list), kind ("break" greys out the row).
+- week: 1
+  day: "Jan 19"
+  topic: "How LLMs work: tokens, weights, and inference"
+  notes: "Course overview · Python Notebook and Drive setup"
+  materials:
+    - { text: "Tutorial 0 — Python setup", href: "tutorials/index.html" }
+    - { text: "Reading: The Illustrated Transformer", href: "https://jalammar.github.io/illustrated-transformer/" }
+  due: "Participation form (submit via Google form posted to Canvas)"
+- week: 1
+  day: "Jan 21"
+  topic: "Designing Production AI Systems: Phases, Factors and Techniques -- Part I"
+  notes: "Production AI · AI Failure Checklist"
+  materials:
+    - { text: "AI Tech Stack — forthcoming", href: "tutorials/index.html" }
+    - { text: "Case Study — forthcoming", href: "tutorials/index.html" }
+  due: "Participation form (submit via Google form posted to Canvas)"
+- week: 1
+  day: "Jan 22"
+  topic: "Lab 1"
+  notes: "Introduction to the Heinz AI platform"
+  materials:
+    - { text: "Technology Instructions — forthcoming", href: "tutorials/index.html" }
+  due: "Self performance plan (submit via Google form posted to Canvas)"
+
+- week: 2
+  day: "Jan 26"
+  topic: "Designing Production AI Systems: Phases, Factors and Techniques -- Part II"
+  notes: "Sampling parameters · JSON schemas · constrained generation"
+  materials:
+    - { text: "Tutorial 2", href: "tutorials/index.html" }
+  due: ["Participation form (submit via Google form posted to Canvas)", "HW01 out"]
+- week: 2
+  day: "Jan 28"
+  topic: "Designing Analytics, Metrics and Tests for Production AI Systems -- Part I"
+  notes: "metrics · testing · construct validation"
+  materials:
+    - { text: "Tutorial 3", href: "tutorials/index.html" }
+  due: "Participation form (submit via Google form posted to Canvas)"
+- week: 2
+  day: "Jan 29"
+  topic: "Lab 2"
+  notes: "Forthcoming"
+  materials:
+    - { text: "Forthcoming", href: "tutorials/index.html" }
+  due: "Lab 1 submission"
+
+- week: 3
+  day: "Feb 2"
+  topic: "Designing Analytics, Metrics and Tests for Production AI Systems -- Part II"
+  notes: "Function schemas · parsing and validating calls"
+  materials:
+    - { text: "Tutorial 4", href: "tutorials/index.html" }
+  due: "Participation form (submit via Google form posted to Canvas)"
+- week: 3
+  day: "Feb 4"
+  topic: "Safety, Security and Privacy -- Part I of III"
+  notes: "safety · security · privacy"
+  materials:
+    - { text: "Tutorial 5", href: "tutorials/index.html" }
+  due: "Participation form (submit via Google form posted to Canvas)"
+- week: 3
+  day: "Feb 5"
+  topic: "Lab 3"
+  notes: "forthcoming · forthcoming"
+  materials:
+    - { text: "forthcoming", href: "tutorials/index.html" }
+  due: "Lab 2 submission"
+
+- week: 4
+  day: "Feb 9"
+  topic: "Safety, Security and Privacy -- Part II of III"
+  notes: "safety · security · privacy"
+  materials:
+    - { text: "forthcoming", href: "https://arxiv.org/abs/2005.11401" }
+  due: ["HW01 due", "HW02 out"]
+- week: 4
+  day: "Feb 11"
+  topic: "Safety, Security and Privacy -- Part III of III"
+  notes: "safety · security · privacy"
+  materials:
+    - { text: "forthcoming", href: "https://arxiv.org/abs/2005.11401" }
+  due: ["HW01 due", "HW02 out"]
+- week: 4
+  day: "Feb 12"
+  topic: "Lab 4"
+  notes: "forthcoming"
+  materials:
+    - { text: "forthcoming", href: "https://arxiv.org/abs/2005.11401" }
+  due: ["Lab 3 submission"]
+
+- week: 5
+  day: "Feb 16"
+  topic: "AI Organization: Design, Planning and Failure Modes -- Part I of II"
+  notes: "ai organizations · workforce planning · financial planning"
+  materials:
+    - { text: "forthcoming", href: "https://arxiv.org/abs/2306.05685" }
+- week: 5
+  day: "Feb 18"
+  topic: "AI Organization: Design, Planning and Failure Modes -- Part II of II"
+  notes: "ai organizations · workforce planning · financial planning"
+  materials:
+    - { text: "forthcoming", href: "https://arxiv.org/abs/2306.05685" }
+- week: 5
+  day: "Feb 19"
+  topic: "Lab 5"
+  notes: "forthcoming"
+  materials:
+    - { text: "forthcoming", href: "https://arxiv.org/abs/2005.11401" }
+  due: ["Lab 4 submission"]
+
+- week: 6
+  day: "Feb 23"
+  topic: "AI Economics: Market, Infrastructure, Governance, Ethical and Environmental Factors -- Part I of II"
+  notes: "economics · infrastructure · governance · ethics · ecological impact"
+  materials:
+    - { text: "forthcoming", href: "https://arxiv.org/abs/2106.09685" }
+  due: ["HW02 due", "Final Project out"]
+- week: 6
+  day: "Feb 23"
+  topic: "AI Economics: Market, Infrastructure, Governance, Ethical and Environmental Factors -- Part II of II"
+  notes: "economics · infrastructure · governance · ethics · ecological impact"
+  materials:
+    - { text: "forthcoming", href: "https://arxiv.org/abs/2106.09685" }
+  due: ["HW02 due", "Final Project out"]
+- week: 5
+  day: "Feb 20"
+  topic: "Reading Day: no lab."
+  notes: "forthcoming"
+  materials:
+    - { text: "forthcoming", href: "https://arxiv.org/abs/2005.11401" }
+  due: ["Lab 5 submission"]
+
+- week: 7
+  day: "Mar 2"
+  topic: "Final Presentations"
+- week: 7
+  day: "Mar 4"
+  topic: "Final Presentations"
+- week: 7
+  day: "Mar 5"
+  topic: "No class"
+  due: ["FINAL PROJET submission"]
+
+
+- week: 8
+  day: "Mar 9"
+  topic: "Spring break — no class"
+  kind: "break"
+

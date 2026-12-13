@@ -1,0 +1,19 @@
+---
+title: "Assignments"
+subtitle: "Specs, due dates, and starter notebooks"
+listing:
+  contents: "hw*.qmd"
+  type: table
+  sort: "date"
+  fields: [title, date, weight, description]
+  field-display-names:
+    title: "Assignment"
+    date: "Due"
+    weight: "Weight"
+    description: "Summary"
+  date-format: "ddd MMM D"
+  sort-ui: false
+  filter-ui: false
+---
+
+Submit everything on [Canvas]({{< var links.canvas >}}). Each assignment page links its Colab starter notebook. Late days are described in the [syllabus](../syllabus.qmd#late-work).

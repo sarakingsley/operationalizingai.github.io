@@ -1,0 +1,37 @@
+---
+title: "Resources"
+subtitle: "Tools, references, and where to get help"
+---
+
+## Getting help
+
+- **Google Chat space** — fastest way to get an answer. Link on Canvas.
+- **Office hours** — {{< var instructor.hours >}}, {{< var instructor.office >}}.
+- **TA office hours** — {{< var ta.hours >}}.
+- **Email** — {{< var instructor.email >}}.
+
+## Course tools
+
+| Tool | What it's for |
+|---|---|
+| [Python Notebooks]({{< var links.colab >}}) | Running tutorials |
+| Course Drive folder | Shared model checkpoints and datasets --> link on Canvas [university email required to access] |
+| [heinzai](https://heinzai.cmu.edu) | AI Platform for labs and assignments --> access restricted to CMU Secure network |
+| [llmbox](https://github.com/YOUR-GITHUB-USERNAME/llmbox) | The course toolkit for chat, tool calling, training metrics, and activation tracing |
+| [RedTeam AI](https://redteamai.heinz.cmu.edu) | Red-teaming exercises --> access restricted to CMU Secure network|
+| [Canvas]({{< var links.canvas >}}) | Submissions and grades |
+
+## Course AI models
+
+The AI models we use are small enough to run on CPU-only hardware and are stored in the shared Drive folder:
+
+- Gemma 3 270M Instruct
+- Phi-4-mini-instruct
+- Llama 3.1 8B Instruct
+- Tiny Aya Global
+
+## References
+
+- [Hugging Face Transformers documentation](https://huggingface.co/docs/transformers)
+- [PyTorch tutorials](https://pytorch.org/tutorials/)
+- [FastAPI documentation](https://fastapi.tiangolo.com/)

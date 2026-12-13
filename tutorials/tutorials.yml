@@ -1,0 +1,38 @@
+# Fields: number, week, title, description, tags, colab (link), notebook (optional .ipynb link)
+# Colab link formats:
+#   From GitHub: https://colab.research.google.com/github/USER/REPO/blob/main/notebooks/00_setup.ipynb
+#   From Drive:  https://colab.research.google.com/drive/FILE_ID
+- number: 0
+  week: 1
+  title: "Python notebook & Drive setup"
+  description: "Mount the course Drive folder, load your first model checkpoint."
+  tags: [Setup]
+  colab: "https://colab.research.google.com/"
+
+- number: 1
+  week: 2
+  title: "Forthcoming"
+  description: "Forthcoming."
+  tags: [Inference, JSON]
+  colab: "https://colab.research.google.com/"
+
+- number: 2
+  week: 3
+  title: "Forthcoming"
+  description: "Forthcoming."
+  tags: [Tools]
+  colab: "https://colab.research.google.com/"
+
+- number: 3
+  week: 4
+  title: "Forthcoming"
+  description: "Forthcoming."
+  tags: [llmbox]
+  colab: "https://colab.research.google.com/"
+
+- number: 4
+  week: 5
+  title: "Forthcoming"
+  description: "Forthcoming."
+  tags: [Interpretability, llmbox]
+  colab: "https://colab.research.google.com/"

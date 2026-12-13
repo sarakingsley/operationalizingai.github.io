@@ -1,0 +1,59 @@
+---
+pagetitle: "Operationalizing AI · 94-879 · Spring 2027"
+listing:
+  id: announcements
+  contents: announcements
+  sort: "date desc"
+  type: table
+  max-items: 4
+  fields: [date, title, description]
+  field-display-names:
+    date: "Posted"
+    title: "Announcement"
+    description: " "
+  date-format: "MMM D"
+  sort-ui: false
+  filter-ui: false
+---
+
+::: {.course-hero}
+[{{< var course.code >}} · {{< var course.term >}} · {{< var course.units >}}]{.eyebrow}
+
+# {{< var course.title >}} {.unnumbered .unlisted}
+
+[{{< var course.tagline >}}]{.lede}
+
+::: {.meta-grid}
+::: {}
+[Meets]{.k}<br>[{{< var course.when >}}]{.v}
+:::
+::: {}
+[Location]{.k}<br>[{{< var course.where >}}]{.v}
+:::
+::: {}
+[Instructor]{.k}<br>[[{{< var instructor.name >}}]({{< var instructor.site >}})]{.v}
+:::
+::: {}
+[Office hours]{.k}<br>[{{< var instructor.hours >}}]{.v}
+:::
+:::
+
+[Syllabus](syllabus.qmd){.pill .primary} [Schedule](schedule.qmd){.pill} [Assignments](assignments/index.qmd){.pill} [Canvas]({{< var links.canvas >}}){.pill} [Google Chat]({{< var links.chat >}}){.pill}
+:::
+
+## About the course
+
+Large language models are easy to demo and hard to ship. This course is about the second part. Working mostly with small, open models you can run and inspect yourself, you will build the pieces of a production LLM system — inference, structured output and tool calling, retrieval-augmented generation, evaluation with human and LLM judges, fine-tuning, red-teaming, and deployment — and learn to measure whether each one actually works.
+
+Every lab runs in **Google Colab**, using course model checkpoints shared through Google Drive, so no local GPU is required.
+
+## Announcements
+
+::: {#announcements}
+:::
+
+## How this site works
+
+- **This site** — syllabus, schedule, readings, assignment specs, and Colab tutorials.
+- **Canvas** — submissions, grades, and anything private.
+- **Google Chat** — questions, discussion, and office-hour links. Post there before emailing.

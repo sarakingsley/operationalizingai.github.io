@@ -1,0 +1,26 @@
+---
+title: "HW01 · Diagnosing Organization and Technology Failures of Production AI System Design"
+description: "AI Product Design | Diagnosing Organization and Technology Failures."
+date: 2027-02-09
+weight: "25%"
+---
+
+[Open starter notebook](https://colab.research.google.com/){.pill .primary} [Submit on Canvas](https://canvas.cmu.edu/){.pill}
+
+## Overview
+
+Load a course model from the shared Drive folder, measure how temperature and top-p change its outputs, and build a small extraction task that must return schema-valid JSON every time.
+
+## Tasks
+
+1. **Profile inference.** Report tokens per second and peak memory for two model sizes.
+2. **Decoding sweep.** Generate answers at three temperatures; describe what changes.
+3. **Structured output.** Define a JSON schema, prompt the model to fill it, validate every output, and report the failure rate before and after your fixes.
+
+## Deliverables
+
+- Completed notebook (`.ipynb`) with all cells run
+- A one-page write-up (PDF) answering the questions in the notebook
+- A short note on any AI tools you used
+
+

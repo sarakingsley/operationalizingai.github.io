@@ -1,0 +1,29 @@
+# ─────────────────────────────────────────────────────────────
+#  Course facts — used across every page via {{< var ... >}}.
+#  Edit here once; pages update on the next build.
+# ─────────────────────────────────────────────────────────────
+course:
+  code: "94-879"
+  title: "Operationalizing AI"
+  term: "Spring 2027"
+  units: "6 units"
+  when: "Tue & Thu · 3:20–5:00 pm"
+  where: "Location available on Canvas."
+  tagline: "This course is a Living Lab -- students are placed into companies and learn how to diagnose AI failure modes to inform the design better of production AI systems — learners transition from Python notebooks to real-world production AI environments with deployed services. As such, students gain familiarity with the full AI compute stack, as well as organizational factors -- people, safety and security, economics, governance -- stakeholders -- that shape the success or failure of AI products. To advance these learning objectives, the course emphasizes real-world problem-solving and developing robust toolboxes for achieving AI engineering and organizational requirements. By the end of the course, the hope is that learners will have an evolved 'compass' (sense) for tackling real-world problems using real-world tactics."
+
+instructor:
+  name: "Sara Kingsley"
+  email: "aiops@andrew.cmu.edu"
+  office: "Location is listed on our Canvas page"
+  hours: "[scheduling link (requires university email to schedule)](https://scheduler.zoom.us/sara-kingsley-8rpw8s/prof-kingsley-office-hours)"
+  site: "https://sarakingsley.github.io"
+
+ta:
+  names: "aiops@andrew.cmu.edu"
+  hours: "TA Office Hours are published on Canvas"
+
+links:
+  canvas: "https://canvas.cmu.edu/"
+  chat: "https://chat.google.com/"
+  colab: "https://colab.research.google.com/"
+  drive: "https://drive.google.com/"

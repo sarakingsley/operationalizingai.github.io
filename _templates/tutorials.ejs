@@ -1,0 +1,14 @@
+<%
+const esc = s => String(s ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+let h = '<div class="card-grid">';
+for (const item of items) {
+  h += `<div class="tile"><div class="eyebrow">Tutorial ${esc(item.number)}${item.week ? " · Week " + esc(item.week) : ""}</div><div class="tile-title">${esc(item.title)}</div><p>${esc(item.description)}</p>`;
+  if (item.tags) h += '<div>' + item.tags.map(t => `<span class="tag">${esc(t)}</span>`).join("") + '</div>';
+  h += '<div style="margin-top:.6rem">';
+  if (item.colab) h += `<a class="pill primary" href="${esc(item.colab)}">Open in Colab</a>`;
+  if (item.notebook) h += `<a class="pill" href="${esc(item.notebook)}">Download .ipynb</a>`;
+  h += '</div></div>';
+}
+h += '</div>';
+%>
+<%= h %>

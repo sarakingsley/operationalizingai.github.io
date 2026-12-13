@@ -1,0 +1,12 @@
+<%
+const esc = s => String(s ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+let h = '<div class="table-responsive"><table class="table schedule-table"><thead><tr><th>Wk</th><th>Date</th><th>Topic</th><th>Readings &amp; materials</th><th>Due</th></tr></thead><tbody>';
+for (const item of items) {
+  h += `<tr class="${esc(item.kind || "")}"><td class="wk">${esc(item.week)}</td><td class="day">${esc(item.day)}</td>`;
+  h += `<td><strong>${esc(item.topic)}</strong>${item.notes ? `<div class="small text-muted">${esc(item.notes)}</div>` : ""}</td>`;
+  h += '<td class="mat">' + (item.materials || []).map(m => m.href ? `<a href="${esc(m.href)}">${esc(m.text)}</a>` : `<span>${esc(m.text)}</span>`).join("") + '</td>';
+  h += '<td>' + [].concat(item.due || []).map(d => `<span class="due">${esc(d)}</span>`).join("<br>") + '</td></tr>';
+}
+h += '</tbody></table></div>';
+%>
+<%= h %>

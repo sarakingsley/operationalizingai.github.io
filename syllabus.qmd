@@ -1,0 +1,76 @@
+---
+title: "Syllabus"
+subtitle: "{{< var course.code >}} · {{< var course.title >}} · {{< var course.term >}}"
+toc: true
+toc-location: right
+toc-title: "On this page"
+---
+
+## Course information
+
+| | |
+|---|---|
+| **Meets** | {{< var course.when >}} |
+| **Location** | {{< var course.where >}} |
+| **Instructor** | {{< var instructor.name >}} · {{< var instructor.email >}} |
+| **Office hours** | {{< var instructor.hours >}} · {{< var instructor.office >}} |
+| **Teaching assistants** | {{< var ta.names >}} · {{< var ta.hours >}} |
+| **Units** | {{< var course.units >}} |
+
+## Description
+
+{{< var course.tagline >}} Students build each layer of a working LLM system on small, open models — inference, structured output, tool calling, retrieval, evaluation, fine-tuning, red-teaming, and deployment — and learn to measure, debug, and defend it.
+
+## Learning objectives
+
+By the end of the course, you will be able to:
+
+1. Load, run, and profile open-weight language models, and reason about latency, memory, and cost trade-offs.
+2. Fine-tune small models and diagnose training with loss curves and other metrics.
+3. Inspect model internals with activation tracing.
+4. Red-team a deployed model and write up its failure modes.
+5. Deploy a model behind an API with sensible limits, monitoring, and access controls.
+
+## Prerequisites
+
+Comfort with Python and pandas; an introductory machine learning course. Prior deep-learning experience helps but is not required.
+
+## Course materials
+
+There is no required textbook. Readings are linked from the [schedule](schedule.qmd). Labs run in [Google Colab]({{< var links.colab >}}); course model checkpoints are shared through a Google Drive folder, so you won't need to download models from Hugging Face.
+
+## Grading
+
+| Component | Weight |
+|---|---:|
+| Homework assignments (2) | 50% |
+| In-class labs, practice engineering ("uplift") activities & participation | 28% |
+| Final project (proposal, demo, report) | 22% |
+
+Letter grades follow the standard scale: A ≥ 93, A− ≥ 90, B+ ≥ 87, B ≥ 83, B− ≥ 80, and so on.
+
+## Policies
+
+### Late work
+
+Each student has **four late days** for the semester, used in whole-day units, with at most two on any one assignment. After that, late work loses 10% per day. Late days don't apply to the final project.
+
+### Use of AI tools
+
+This is a course about AI systems, and you may use AI assistants for coding and debugging. You are responsible for everything you submit: you must be able to explain any code or analysis in your work, and you must note which tools you used and how in each submission. Using AI to write reflection or analysis sections is not permitted unless an assignment says otherwise.
+
+### Collaboration and academic integrity
+
+You may discuss ideas with classmates; your submitted code and writing must be your own. List anyone you worked with. All work is subject to Carnegie Mellon's [policy on academic integrity](https://www.cmu.edu/academic-integrity/).
+
+### Accommodations
+
+If you have a disability and an accommodations letter from the [Office of Disability Resources](https://www.cmu.edu/disability-resources/), please share it with me early in the semester so we can discuss how to put your accommodations in place.
+
+### Wellbeing
+
+Take care of yourself. If you're struggling, please reach out — to me, to your academic advisor, or to [Counseling and Psychological Services (CaPS)](https://www.cmu.edu/counseling/).
+
+::: {.callout-note}
+This syllabus may change during the semester. Changes are announced on the course home page and Canvas.
+:::

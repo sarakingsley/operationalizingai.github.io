@@ -1,0 +1,51 @@
+# Course website — course facts live in _variables.yml
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Operationalizing AI"                                        # EDIT
+  description: "Graduate course, Heinz College, Carnegie Mellon University"
+  site-url: "https://operationalizingai.github.io"  # EDIT
+  favicon: assets/img/favicon.svg
+  open-graph: true
+  back-to-top-navigation: true
+  page-navigation: false
+  search: true
+  navbar:
+    left:
+      - text: Syllabus
+        href: syllabus.qmd
+      - text: Schedule
+        href: schedule.qmd
+      - text: Assignments
+        href: assignments/index.qmd
+      - text: Tutorials
+        href: tutorials/index.qmd
+      - text: Resources
+        href: resources.qmd
+    right:
+      - text: Canvas
+        href: https://canvas.cmu.edu/                                       # EDIT
+      - icon: chat-dots
+        href: https://chat.google.com/                                      # EDIT: course Chat space
+        aria-label: Course Google Chat space
+      - icon: person-circle
+        href: https://sarakingsley.github.io                       # EDIT
+        aria-label: Instructor website
+  page-footer:
+    left: "94-879 · Spring 2027 · Heinz College, Carnegie Mellon University"
+    right: "Instructor: [Sara Kingsley](https://sarakingsley.github.io)"
+
+format:
+  html:
+    theme:
+      light: [cosmo, assets/styles/common.scss, assets/styles/light.scss]
+      dark: [cosmo, assets/styles/common.scss, assets/styles/dark.scss]
+    smooth-scroll: true
+    link-external-newwindow: true
+    grid:
+      body-width: 960px
+
+execute:
+  freeze: auto
