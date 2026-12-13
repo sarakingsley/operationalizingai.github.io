@@ -1,0 +1,23 @@
+[
+  {
+    "listing": "/schedule.html",
+    "items": []
+  },
+  {
+    "listing": "/index.html",
+    "items": [
+      "/announcements/2027-01-12-welcome.html"
+    ]
+  },
+  {
+    "listing": "/assignments/index.html",
+    "items": [
+      "/assignments/hw01.html",
+      "/assignments/hw02.html"
+    ]
+  },
+  {
+    "listing": "/tutorials/index.html",
+    "items": []
+  }
+]

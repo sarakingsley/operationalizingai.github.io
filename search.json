@@ -1,0 +1,205 @@
+[
+  {
+    "objectID": "schedule.html",
+    "href": "schedule.html",
+    "title": "Schedule",
+    "section": "",
+    "text": "Readings should be done before the week’s first session. Assignments are due at 11:59 pm Eastern on the date shown and are submitted on Canvas.\n\n\n\n\n\n\nWk\n\n\nDate\n\n\nTopic\n\n\nReadings & materials\n\n\nDue\n\n\n\n\n\n\n1\n\n\nJan 19\n\n\nHow LLMs work: tokens, weights, and inference\n\nCourse overview · Python Notebook and Drive setup\n\n\n\nTutorial 0 — Python setupReading: The Illustrated Transformer\n\n\nParticipation form (submit via Google form posted to Canvas)\n\n\n\n\n1\n\n\nJan 21\n\n\nDesigning Production AI Systems: Phases, Factors and Techniques – Part I\n\nProduction AI · AI Failure Checklist\n\n\n\nAI Tech Stack — forthcomingCase Study — forthcoming\n\n\nParticipation form (submit via Google form posted to Canvas)\n\n\n\n\n1\n\n\nJan 22\n\n\nLab 1\n\nIntroduction to the Heinz AI platform\n\n\n\nTechnology Instructions — forthcoming\n\n\nSelf performance plan (submit via Google form posted to Canvas)\n\n\n\n\n2\n\n\nJan 26\n\n\nDesigning Production AI Systems: Phases, Factors and Techniques – Part II\n\nSampling parameters · JSON schemas · constrained generation\n\n\n\nTutorial 2\n\n\nParticipation form (submit via Google form posted to Canvas)HW01 out\n\n\n\n\n2\n\n\nJan 28\n\n\nDesigning Analytics, Metrics and Tests for Production AI Systems – Part I\n\nmetrics · testing · construct validation\n\n\n\nTutorial 3\n\n\nParticipation form (submit via Google form posted to Canvas)\n\n\n\n\n2\n\n\nJan 29\n\n\nLab 2\n\nForthcoming\n\n\n\nForthcoming\n\n\nLab 1 submission\n\n\n\n\n3\n\n\nFeb 2\n\n\nDesigning Analytics, Metrics and Tests for Production AI Systems – Part II\n\nFunction schemas · parsing and validating calls\n\n\n\nTutorial 4\n\n\nParticipation form (submit via Google form posted to Canvas)\n\n\n\n\n3\n\n\nFeb 4\n\n\nSafety, Security and Privacy – Part I of III\n\nsafety · security · privacy\n\n\n\nTutorial 5\n\n\nParticipation form (submit via Google form posted to Canvas)\n\n\n\n\n3\n\n\nFeb 5\n\n\nLab 3\n\nforthcoming · forthcoming\n\n\n\nforthcoming\n\n\nLab 2 submission\n\n\n\n\n4\n\n\nFeb 9\n\n\nSafety, Security and Privacy – Part II of III\n\nsafety · security · privacy\n\n\n\nforthcoming\n\n\nHW01 dueHW02 out\n\n\n\n\n4\n\n\nFeb 11\n\n\nSafety, Security and Privacy – Part III of III\n\nsafety · security · privacy\n\n\n\nforthcoming\n\n\nHW01 dueHW02 out\n\n\n\n\n4\n\n\nFeb 12\n\n\nLab 4\n\nforthcoming\n\n\n\nforthcoming\n\n\nLab 3 submission\n\n\n\n\n5\n\n\nFeb 16\n\n\nAI Organization: Design, Planning and Failure Modes – Part I of II\n\nai organizations · workforce planning · financial planning\n\n\n\nforthcoming\n\n\n\n\n\n\n5\n\n\nFeb 18\n\n\nAI Organization: Design, Planning and Failure Modes – Part II of II\n\nai organizations · workforce planning · financial planning\n\n\n\nforthcoming\n\n\n\n\n\n\n5\n\n\nFeb 19\n\n\nLab 5\n\nforthcoming\n\n\n\nforthcoming\n\n\nLab 4 submission\n\n\n\n\n6\n\n\nFeb 23\n\n\nAI Economics: Market, Infrastructure, Governance, Ethical and Environmental Factors – Part I of II\n\neconomics · infrastructure · governance · ethics · ecological impact\n\n\n\nforthcoming\n\n\nHW02 dueFinal Project out\n\n\n\n\n6\n\n\nFeb 23\n\n\nAI Economics: Market, Infrastructure, Governance, Ethical and Environmental Factors – Part II of II\n\neconomics · infrastructure · governance · ethics · ecological impact\n\n\n\nforthcoming\n\n\nHW02 dueFinal Project out\n\n\n\n\n5\n\n\nFeb 20\n\n\nReading Day: no lab.\n\nforthcoming\n\n\n\nforthcoming\n\n\nLab 5 submission\n\n\n\n\n7\n\n\nMar 2\n\n\nFinal Presentations\n\n\n\n\n\n\n\n\n7\n\n\nMar 4\n\n\nFinal Presentations\n\n\n\n\n\n\n\n\n7\n\n\nMar 5\n\n\nNo class\n\n\n\n\nFINAL PROJET submission\n\n\n\n\n8\n\n\nMar 9\n\n\nSpring break — no class\n\n\n\n\n\n\n\n\n\nNo matching items\n\n\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "syllabus.html",
+    "href": "syllabus.html",
+    "title": "Syllabus",
+    "section": "",
+    "text": "Meets\nTue & Thu · 3:20–5:00 pm\n\n\nLocation\nLocation available on Canvas.\n\n\nInstructor\nSara Kingsley · aiops@andrew.cmu.edu\n\n\nOffice hours\nscheduling link (requires university email to schedule) · Location is listed on our Canvas page\n\n\nTeaching assistants\naiops@andrew.cmu.edu · TA Office Hours are published on Canvas\n\n\nUnits\n6 units"
+  },
+  {
+    "objectID": "syllabus.html#course-information",
+    "href": "syllabus.html#course-information",
+    "title": "Syllabus",
+    "section": "",
+    "text": "Meets\nTue & Thu · 3:20–5:00 pm\n\n\nLocation\nLocation available on Canvas.\n\n\nInstructor\nSara Kingsley · aiops@andrew.cmu.edu\n\n\nOffice hours\nscheduling link (requires university email to schedule) · Location is listed on our Canvas page\n\n\nTeaching assistants\naiops@andrew.cmu.edu · TA Office Hours are published on Canvas\n\n\nUnits\n6 units"
+  },
+  {
+    "objectID": "syllabus.html#description",
+    "href": "syllabus.html#description",
+    "title": "Syllabus",
+    "section": "Description",
+    "text": "Description\nThis course is a Living Lab – students are placed into companies and learn how to diagnose AI failure modes to inform the design better of production AI systems — learners transition from Python notebooks to real-world production AI environments with deployed services. As such, students gain familiarity with the full AI compute stack, as well as organizational factors – people, safety and security, economics, governance – stakeholders – that shape the success or failure of AI products. To advance these learning objectives, the course emphasizes real-world problem-solving and developing robust toolboxes for achieving AI engineering and organizational requirements. By the end of the course, the hope is that learners will have an evolved ‘compass’ (sense) for tackling real-world problems using real-world tactics. Students build each layer of a working LLM system on small, open models — inference, structured output, tool calling, retrieval, evaluation, fine-tuning, red-teaming, and deployment — and learn to measure, debug, and defend it."
+  },
+  {
+    "objectID": "syllabus.html#learning-objectives",
+    "href": "syllabus.html#learning-objectives",
+    "title": "Syllabus",
+    "section": "Learning objectives",
+    "text": "Learning objectives\nBy the end of the course, you will be able to:\n\nLoad, run, and profile open-weight language models, and reason about latency, memory, and cost trade-offs.\nFine-tune small models and diagnose training with loss curves and other metrics.\nInspect model internals with activation tracing.\nRed-team a deployed model and write up its failure modes.\nDeploy a model behind an API with sensible limits, monitoring, and access controls."
+  },
+  {
+    "objectID": "syllabus.html#prerequisites",
+    "href": "syllabus.html#prerequisites",
+    "title": "Syllabus",
+    "section": "Prerequisites",
+    "text": "Prerequisites\nComfort with Python and pandas; an introductory machine learning course. Prior deep-learning experience helps but is not required."
+  },
+  {
+    "objectID": "syllabus.html#course-materials",
+    "href": "syllabus.html#course-materials",
+    "title": "Syllabus",
+    "section": "Course materials",
+    "text": "Course materials\nThere is no required textbook. Readings are linked from the schedule. Labs run in Google Colab; course model checkpoints are shared through a Google Drive folder, so you won’t need to download models from Hugging Face."
+  },
+  {
+    "objectID": "syllabus.html#grading",
+    "href": "syllabus.html#grading",
+    "title": "Syllabus",
+    "section": "Grading",
+    "text": "Grading\n\n\n\n\n\n\n\nComponent\nWeight\n\n\n\n\nHomework assignments (2)\n50%\n\n\nIn-class labs, practice engineering (“uplift”) activities & participation\n28%\n\n\nFinal project (proposal, demo, report)\n22%\n\n\n\nLetter grades follow the standard scale: A ≥ 93, A− ≥ 90, B+ ≥ 87, B ≥ 83, B− ≥ 80, and so on."
+  },
+  {
+    "objectID": "syllabus.html#policies",
+    "href": "syllabus.html#policies",
+    "title": "Syllabus",
+    "section": "Policies",
+    "text": "Policies\n\nLate work\nEach student has four late days for the semester, used in whole-day units, with at most two on any one assignment. After that, late work loses 10% per day. Late days don’t apply to the final project.\n\n\nUse of AI tools\nThis is a course about AI systems, and you may use AI assistants for coding and debugging. You are responsible for everything you submit: you must be able to explain any code or analysis in your work, and you must note which tools you used and how in each submission. Using AI to write reflection or analysis sections is not permitted unless an assignment says otherwise.\n\n\nCollaboration and academic integrity\nYou may discuss ideas with classmates; your submitted code and writing must be your own. List anyone you worked with. All work is subject to Carnegie Mellon’s policy on academic integrity.\n\n\nAccommodations\nIf you have a disability and an accommodations letter from the Office of Disability Resources, please share it with me early in the semester so we can discuss how to put your accommodations in place.\n\n\nWellbeing\nTake care of yourself. If you’re struggling, please reach out — to me, to your academic advisor, or to Counseling and Psychological Services (CaPS).\n\n\n\n\n\n\nNote\n\n\n\nThis syllabus may change during the semester. Changes are announced on the course home page and Canvas."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Operationalizing AI",
+    "section": "",
+    "text": "94-879 · Spring 2027 · 6 units\n\n\nThis course is a Living Lab – students are placed into companies and learn how to diagnose AI failure modes to inform the design better of production AI systems — learners transition from Python notebooks to real-world production AI environments with deployed services. As such, students gain familiarity with the full AI compute stack, as well as organizational factors – people, safety and security, economics, governance – stakeholders – that shape the success or failure of AI products. To advance these learning objectives, the course emphasizes real-world problem-solving and developing robust toolboxes for achieving AI engineering and organizational requirements. By the end of the course, the hope is that learners will have an evolved ‘compass’ (sense) for tackling real-world problems using real-world tactics.\n\n\nMeetsTue & Thu · 3:20–5:00 pm\n\n\nLocationLocation available on Canvas.\n\n\nInstructorSara Kingsley\n\n\nOffice hoursscheduling link (requires university email to schedule)\n\n\nSyllabus Schedule Assignments Canvas Google Chat"
+  },
+  {
+    "objectID": "index.html#about-the-course",
+    "href": "index.html#about-the-course",
+    "title": "Operationalizing AI",
+    "section": "About the course",
+    "text": "About the course\nLarge language models are easy to demo and hard to ship. This course is about the second part. Working mostly with small, open models you can run and inspect yourself, you will build the pieces of a production LLM system — inference, structured output and tool calling, retrieval-augmented generation, evaluation with human and LLM judges, fine-tuning, red-teaming, and deployment — and learn to measure whether each one actually works.\nEvery lab runs in Google Colab, using course model checkpoints shared through Google Drive, so no local GPU is required."
+  },
+  {
+    "objectID": "index.html#announcements",
+    "href": "index.html#announcements",
+    "title": "Operationalizing AI",
+    "section": "Announcements",
+    "text": "Announcements\n\n\n\n\n\n\nPosted\n\n\n\nAnnouncement\n\n\n\n \n\n\n\n\n\n\n\n\nJan 12\n\n\nWelcome to the course\n\n\nJoin the Google Chat space and run the Colab setup notebook before the first class.\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "index.html#how-this-site-works",
+    "href": "index.html#how-this-site-works",
+    "title": "Operationalizing AI",
+    "section": "How this site works",
+    "text": "How this site works\n\nThis site — syllabus, schedule, readings, assignment specs, and Colab tutorials.\nCanvas — submissions, grades, and anything private.\nGoogle Chat — questions, discussion, and office-hour links. Post there before emailing."
+  },
+  {
+    "objectID": "assignments/index.html",
+    "href": "assignments/index.html",
+    "title": "Assignments",
+    "section": "",
+    "text": "Submit everything on Canvas. Each assignment page links its Colab starter notebook. Late days are described in the syllabus.\n\n\n\n\n\n\n\n\n\n\nAssignment\n\n\n\nDue\n\n\n\nWeight\n\n\n\nSummary\n\n\n\n\n\n\n\n\nHW01 · Diagnosing Organization and Technology Failures of Production AI System Design\n\n\nTue Feb 9\n\n\n25%\n\n\nAI Product Design | Diagnosing Organization and Technology Failures.\n\n\n\n\n\n\nHW02 · AI Safety and Security Methods\n\n\nTue Feb 23\n\n\n25%\n\n\nDiagnosing AI Safety and Security concerns using real-world tools and tactics.\n\n\n\n\n\n\nNo matching items\n Back to top"
+  },
+  {
+    "objectID": "assignments/hw02.html",
+    "href": "assignments/hw02.html",
+    "title": "HW02 · AI Safety and Security Methods",
+    "section": "",
+    "text": "Open starter Python notebook Submit on Canvas"
+  },
+  {
+    "objectID": "assignments/hw02.html#overview",
+    "href": "assignments/hw02.html#overview",
+    "title": "HW02 · AI Safety and Security Methods",
+    "section": "Overview",
+    "text": "Overview\nYou’ll build a retrieval pipeline over a provided corpus, generate answers with a course model, and then use a second model as a judge that rates each answer on a Likert scale. The key question: how far can you trust the judge?\nThe notebook runs entirely in Colab and loads models from the course Drive folder — no Hugging Face downloads."
+  },
+  {
+    "objectID": "assignments/hw02.html#tasks",
+    "href": "assignments/hw02.html#tasks",
+    "title": "HW02 · AI Safety and Security Methods",
+    "section": "Tasks",
+    "text": "Tasks\n\nRetrieval. Chunk the corpus, embed it, and implement top-k search. Report recall@k on the provided questions.\nGeneration. Answer each question using retrieved context.\nDefine the construct. Name the single quality your judge will rate (for example, faithfulness to the retrieved context) and write a 1–5 rubric for it.\nHand-label. Rate a sample of questions from each category yourself, using your rubric.\nJudge & agree. Run the LLM judge on the same sample and compute agreement with your labels (exact agreement, within-one agreement, and Cohen’s weighted κ). Discuss where and why they disagree."
+  },
+  {
+    "objectID": "assignments/hw02.html#deliverables",
+    "href": "assignments/hw02.html#deliverables",
+    "title": "HW02 · AI Safety and Security Methods",
+    "section": "Deliverables",
+    "text": "Deliverables\n\nCompleted notebook with all cells run\nYour hand labels (CSV)\nA two-page write-up covering your construct, rubric, agreement results, and recommendations"
+  },
+  {
+    "objectID": "assignments/hw01.html",
+    "href": "assignments/hw01.html",
+    "title": "HW01 · Diagnosing Organization and Technology Failures of Production AI System Design",
+    "section": "",
+    "text": "Open starter notebook Submit on Canvas"
+  },
+  {
+    "objectID": "assignments/hw01.html#overview",
+    "href": "assignments/hw01.html#overview",
+    "title": "HW01 · Diagnosing Organization and Technology Failures of Production AI System Design",
+    "section": "Overview",
+    "text": "Overview\nLoad a course model from the shared Drive folder, measure how temperature and top-p change its outputs, and build a small extraction task that must return schema-valid JSON every time."
+  },
+  {
+    "objectID": "assignments/hw01.html#tasks",
+    "href": "assignments/hw01.html#tasks",
+    "title": "HW01 · Diagnosing Organization and Technology Failures of Production AI System Design",
+    "section": "Tasks",
+    "text": "Tasks\n\nProfile inference. Report tokens per second and peak memory for two model sizes.\nDecoding sweep. Generate answers at three temperatures; describe what changes.\nStructured output. Define a JSON schema, prompt the model to fill it, validate every output, and report the failure rate before and after your fixes."
+  },
+  {
+    "objectID": "assignments/hw01.html#deliverables",
+    "href": "assignments/hw01.html#deliverables",
+    "title": "HW01 · Diagnosing Organization and Technology Failures of Production AI System Design",
+    "section": "Deliverables",
+    "text": "Deliverables\n\nCompleted notebook (.ipynb) with all cells run\nA one-page write-up (PDF) answering the questions in the notebook\nA short note on any AI tools you used"
+  },
+  {
+    "objectID": "announcements/2027-01-12-welcome.html",
+    "href": "announcements/2027-01-12-welcome.html",
+    "title": "Welcome to the course",
+    "section": "",
+    "text": "Welcome! Before our first meeting:\n\nJoin the course Google Chat space (link on Canvas).\nOpen the Colab setup tutorial and confirm you can load a course model from the shared Drive folder.\nSkim the syllabus, especially the policy on AI tools.\n\nSee you in class.\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "tutorials/index.html",
+    "href": "tutorials/index.html",
+    "title": "Tutorials",
+    "section": "",
+    "text": "Each tutorial opens in Google Colab. Choose File → Save a copy in Drive before you edit, then mount Google Drive when the notebook asks so it can load the course model checkpoints.\n\n\n\n\n\n\nTipHeinz AI Platform\n\n\n\nAccess Heinz AI platform → open Jupyter Lab (using access code from teaching team) → select appropropriate kernel.\n\n\n\n\n\n\nTutorial 0 · Week 1\n\n\nPython notebook & Drive setup\n\n\nMount the course Drive folder, load your first model checkpoint.\n\n\nSetup\n\n\nOpen in Colab\n\n\n\n\nTutorial 1 · Week 2\n\n\nForthcoming\n\n\nForthcoming.\n\n\nInferenceJSON\n\n\nOpen in Colab\n\n\n\n\nTutorial 2 · Week 3\n\n\nForthcoming\n\n\nForthcoming.\n\n\nTools\n\n\nOpen in Colab\n\n\n\n\nTutorial 3 · Week 4\n\n\nForthcoming\n\n\nForthcoming.\n\n\nllmbox\n\n\nOpen in Colab\n\n\n\n\nTutorial 4 · Week 5\n\n\nForthcoming\n\n\nForthcoming.\n\n\nInterpretabilityllmbox\n\n\nOpen in Colab\n\n\n\nNo matching items\n\n\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "resources.html",
+    "href": "resources.html",
+    "title": "Resources",
+    "section": "",
+    "text": "Google Chat space — fastest way to get an answer. Link on Canvas.\nOffice hours — scheduling link (requires university email to schedule), Location is listed on our Canvas page.\nTA office hours — TA Office Hours are published on Canvas.\nEmail — aiops@andrew.cmu.edu."
+  },
+  {
+    "objectID": "resources.html#getting-help",
+    "href": "resources.html#getting-help",
+    "title": "Resources",
+    "section": "",
+    "text": "Google Chat space — fastest way to get an answer. Link on Canvas.\nOffice hours — scheduling link (requires university email to schedule), Location is listed on our Canvas page.\nTA office hours — TA Office Hours are published on Canvas.\nEmail — aiops@andrew.cmu.edu."
+  },
+  {
+    "objectID": "resources.html#course-tools",
+    "href": "resources.html#course-tools",
+    "title": "Resources",
+    "section": "Course tools",
+    "text": "Course tools\n\n\n\nTool\nWhat it’s for\n\n\n\n\nPython Notebooks\nRunning tutorials\n\n\nCourse Drive folder\nShared model checkpoints and datasets –&gt; link on Canvas [university email required to access]\n\n\nheinzai\nAI Platform for labs and assignments –&gt; access restricted to CMU Secure network\n\n\nllmbox\nThe course toolkit for chat, tool calling, training metrics, and activation tracing\n\n\nRedTeam AI\nRed-teaming exercises –&gt; access restricted to CMU Secure network\n\n\nCanvas\nSubmissions and grades"
+  },
+  {
+    "objectID": "resources.html#course-ai-models",
+    "href": "resources.html#course-ai-models",
+    "title": "Resources",
+    "section": "Course AI models",
+    "text": "Course AI models\nThe AI models we use are small enough to run on CPU-only hardware and are stored in the shared Drive folder:\n\nGemma 3 270M Instruct\nPhi-4-mini-instruct\nLlama 3.1 8B Instruct\nTiny Aya Global"
+  },
+  {
+    "objectID": "resources.html#references",
+    "href": "resources.html#references",
+    "title": "Resources",
+    "section": "References",
+    "text": "References\n\nHugging Face Transformers documentation\nPyTorch tutorials\nFastAPI documentation"
+  }
+]
